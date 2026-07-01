@@ -1,0 +1,707 @@
+Master Career Inventory (The Foundation)
+Master database
+Career Summary
+Business Process & Data Analyst with 9+ years of professional experience spanning business operations, process improvement, data management, and analytics. Experienced in documenting and optimizing business processes, developing SOPs, conducting gap analysis, and supporting digital transformation initiatives. Skilled in SQL, Python, PostgreSQL, Power BI, Oracle ERP, data governance, dashboard development, and reporting automation. Proven ability to collaborate with cross-functional stakeholders, translate business requirements into actionable solutions, and deliver process documentation, analytics platforms, and reporting solutions that improve operational efficiency and decision-making.
+
+Employment History
+DAG Industries Nigeria Ltd
+Position
+1.	Business Process & Data Analyst
+Duration
+November 2025 – Present
+Responsibilities
+Business Process Analysis
+•	Conduct process discovery sessions with department heads and process owners. 
+•	Document AS-IS business processes. 
+•	Create workflow diagrams and process flowcharts. 
+•	Identify process gaps, bottlenecks, and inefficiencies. 
+•	Develop process improvement recommendations. 
+•	Support business process standardization initiatives.
+Data Governance & Data Management
+•	Identify and document business data elements
+•	Develop data mapping tables and data dictionaries
+•	Establish naming conventions and data standards. 
+•	Clean and standardize datasets. 
+•	Support data quality improvement initiatives. 
+Business Intelligence & Analytics
+•	Build dashboards and reports using Power BI and Metabase. 
+•	Analyze operational and marketing data. 
+•	Develop KPI reporting solutions. 
+Digital Transformation
+•	Support process digitization initiatives. 
+•	Document business requirements. 
+•	Assist Oracle ERP process alignment activities. 
+Training & Change Management
+•	Deliver Microsoft Loop training. 
+•	Conduct Data Governance and Data Quality awareness sessions.
+
+Major Projects
+1. Enterprise Process Documentation & Improvement Initiative
+Period: Nov 2025 – Present
+Departments Covered
+•	HR 
+•	Admin 
+•	Payroll 
+•	Sales 2W 
+•	Sales 3W 
+•	Production 2W 
+•	Production 3W 
+•	IT 
+•	Spare Parts 
+•	Tyre 
+Objective
+Document and standardize business processes across departments to support digital transformation and operational efficiency.
+Deliverables
+•	Process Documentation 
+•	Process Flowcharts 
+•	Data Mapping Tables 
+•	Proposed Improvement Recommendations 
+Stakeholders
+•	Heads of Department 
+•	Process Owners 
+•	Functional Managers 
+•	Oracle ERP Team 
+•	Executive Management 
+Technologies
+•	Microsoft Loop 
+•	Visio / Flowchart Tools 
+•	Excel 
+•	Oracle ERP 
+•	Jira 
+Outcome
+•	Standardized business process documentation across multiple departments. 
+•	Established baseline process repository for future automation 
+•	Identified process improvement opportunities across operational functions.
+
+2. HR Lifecycle Process Mapping & Recruitment Portal Requirements Project
+Objective
+Document the end-to-end employee lifecycle and recruitment processes to support the development of the organization's HR recruitment portal.
+Responsibilities
+•	Conducted process discovery sessions with HR stakeholders. 
+•	Documented the end-to-end employee lifecycle from recruitment to employee exit. 
+•	Mapped current HR workflows, approvals, and business rules. 
+•	Identified process gaps and opportunities for process standardization. 
+•	Prepared process documentation used as a reference for portal design and development. 
+•	Worked with the software developer to clarify process requirements and workflow logic. 
+Deliverables
+•	Employee Lifecycle Process Maps 
+•	Recruitment Process Flowcharts 
+•	Business Rules Documentation 
+•	Functional Requirements Documentation 
+•	Process Improvement Recommendations 
+Stakeholders
+•	HR Department 
+•	Software Developer 
+•	Department Managers 
+•	Executive Management 
+Technologies
+•	Microsoft Loop 
+•	Draw.io
+•	Jira 
+•	Excel 
+Outcome
+•	Produced the process documentation and workflow requirements used to guide the development of the company's HR recruitment portal. 
+•	Established a standardized view of HR processes from recruitment through employee exit. 
+•	Improved alignment between HR operations and system design requirements.
+•	
+3. Website Marketing Analytics Platform
+Status
+Phase 1 Completed (April 2026 – June 2026)
+Phase 2 Planned (Automation & Power BI Migration)
+Objective
+Develop a centralized website analytics solution that automates the collection, storage, analysis, and reporting of website performance data, providing management with a single source of truth for monitoring visitor behaviour, traffic acquisition, audience demographics, product interest, and website growth trends.
+Business Problem
+Website performance reporting was largely manual and lacked a centralized reporting environment. Management required a reliable and scalable solution that could consolidate Google Analytics 4 data, reduce manual reporting effort, provide consistent performance metrics, and support data-driven marketing and business decisions.
+Responsibilities
+•	Requirements Gathering
+•	Reviewed website reporting requirements with stakeholders. 
+•	Identified key business KPIs and reporting metrics. 
+•	Defined dashboard requirements and reporting objectives. 
+Data Extraction
+•	Connected Python applications to the Google Analytics 4 API. 
+•	Extracted website traffic, visitor, engagement, and acquisition data. 
+•	Retrieved audience demographics and behavioural metrics. 
+Data Transformation
+•	Cleaned and standardized extracted datasets. 
+•	Removed inconsistencies and prepared business-ready reporting data. 
+•	Structured datasets for analytics and visualization. 
+Database Development
+•	Designed and developed PostgreSQL reporting tables. 
+•	Loaded transformed datasets into a centralized reporting database. 
+•	Established a scalable analytics data structure. 
+Dashboard Development
+•	Designed and developed a five-page executive reporting dashboard in Metabase. 
+•	Created visualizations and KPI reporting views for business stakeholders. 
+•	Developed reporting views focused on website performance, audience behaviour, acquisition channels, content engagement, and growth trends. 
+Business Analysis
+•	Interpreted website performance data. 
+•	Identified trends, opportunities, and performance drivers. 
+•	Produced business insights and recommendations for management.
+Solution Architecture
+Google Analytics 4 (GA4)
+↓
+Python ETL Pipeline
+(Extract → Transform → Load)
+↓
+PostgreSQL Database
+↓
+Metabase Dashboards
+↓
+Business Reporting & Decision Making
+Data Sources
+•	Google Analytics 4 (GA4) 
+Technologies
+•	Python 
+•	PostgreSQL 
+•	Google Analytics 4 API 
+•	Metabase 
+•	SQL 
+•	Excel 
+Dashboard Deliverables
+a.	Executive Summary Dashboard
+Provided an overall view of website performance including:
+•	Sessions 
+•	Users 
+•	New Visitors 
+•	Returning Visitors 
+•	Page Views 
+•	Bounce Rate 
+•	Average Session Duration 
+b.	Traffic Sources Dashboard
+Analyzed:
+•	Organic Search 
+•	Direct Traffic 
+•	Organic Social 
+•	Referral Traffic 
+•	Traffic Quality 
+•	Bounce Rates by Source 
+c.	Audience Insights Dashboard
+Analyzed:
+•	New vs Returning Visitors 
+•	Device Usage 
+•	Geographic Distribution 
+•	Country Performance 
+•	City-Level Performance 
+d.	Content Performance & Product Interest Dashboard
+Analyzed:
+•	Most Visited Pages 
+•	Highest Engagement Pages 
+•	Product Interest Trends 
+•	Visitor Behaviour Patterns 
+e.	Growth Tracker Dashboard
+Tracked:
+•	Monthly Traffic Trends 
+•	Visitor Growth 
+•	Page View Trends 
+•	Engagement Quality 
+•	Bounce Rate Trends
+Key Business Insights Generated
+•	Organic Search contributed approximately 57% of website traffic and was identified as the primary acquisition channel. 
+•	Direct traffic contributed approximately 32% of sessions, demonstrating strong brand awareness and repeat visitation. 
+•	Visitor retention improved during the reporting period, with returning visitors exceeding new visitors in May. 
+•	Nigeria was identified as the primary market, with Lagos generating the highest level of engagement. 
+•	Product-specific pages consistently achieved higher engagement than general corporate pages. 
+•	Two-Wheeler products generated the highest level of customer interest. 
+•	Social media contributed a relatively small percentage of traffic, highlighting opportunities for future marketing optimization. 
+•	The website was functioning effectively as both a brand awareness platform and a product discovery channel.
+Deliverables
+•	Python ETL Pipeline 
+•	Google Analytics 4 API Integration 
+•	PostgreSQL Reporting Database 
+•	Data Transformation Framework 
+•	Five-Page Metabase Dashboard 
+•	Website KPI Framework 
+•	Website Performance Analysis Report 
+•	Executive Business Insights Report
+Stakeholders
+•	Management Team 
+•	Marketing Team 
+•	Sales Team 
+•	Business Leadership
+Outcome / Business Value
+•	Established the organization's first centralized website analytics reporting platform. 
+•	Created a single source of truth for website performance monitoring. 
+•	Reduced manual website reporting activities through automated data extraction and centralized reporting. 
+•	Enabled management to monitor visitor behaviour, acquisition channels, audience demographics, engagement levels, and product interest through a unified dashboard. 
+•	Provided actionable insights to support marketing strategy, product promotion, audience targeting, and website optimization decisions. 
+•	Built the foundation for Phase 2 automation, advanced reporting, and Power BI implementation. 
+4. IT Service Desk Analytics & Data Quality Improvement Project
+Objective
+Provide visibility into IT support operations by transforming raw ticket data into actionable reporting while identifying data quality issues affecting performance measurement.
+Business Problem
+The IT department lacked standardized ticket reporting and reliable performance metrics. Ticket data contained inconsistencies that limited the organization's ability to measure service performance, resolution times, and support workload accurately.
+Responsibilities
+•	Collected and reviewed IT support ticket data. 
+•	Cleaned and standardized ticket records for reporting purposes. 
+•	Resolved inconsistencies in ticket statuses, date formats, and categorization. 
+•	Defined key performance indicators for IT service monitoring. 
+•	Developed an interactive Power BI dashboard to visualize ticket activity and support performance. 
+•	Analyzed ticket trends, workload distribution, issue categories, and resolution status. 
+•	Assessed data quality issues impacting reporting reliability. 
+•	Presented findings and recommendations to management. 
+Dashboard Components
+•	Total Tickets 
+•	Resolved Tickets 
+•	Open Tickets 
+•	Resolution Rate (%) 
+•	Priority Distribution 
+•	Ticket Volume by Day 
+•	Ticket Category Analysis 
+•	Ticket Status Breakdown 
+•	Ticket Volume by Department 
+•	Ticket Logging Channel Analysis 
+Deliverables
+•	Power BI IT Service Desk Dashboard 
+•	Data Cleaning & Standardization Framework 
+•	IT Performance Analysis Report 
+•	KPI Reporting Framework 
+•	Data Quality Assessment Report 
+•	Process Improvement Recommendations 
+Technologies
+•	Power BI 
+•	Excel 
+•	Power Query 
+•	Data Validation Techniques 
+Stakeholders
+•	IT Department 
+•	IT Support Team 
+•	Department Heads 
+•	Management Team 
+Key Findings
+•	Analyzed 83 IT support tickets within the reporting period. 
+•	Achieved visibility into ticket volumes, categories, departments, priorities, and resolution status. 
+•	Identified missing resolution dates and times. 
+•	Identified inconsistent ticket status naming conventions. 
+•	Identified mixed date formats that affected reporting accuracy. 
+•	Determined that existing data quality issues prevented reliable SLA and turnaround time measurement. 
+Recommendations
+•	Standardize ticket status values (Resolved, Pending, In Progress). 
+•	Standardize priority classifications (High, Medium, Low). 
+•	Implement mandatory resolution date and time fields. 
+•	Establish data validation controls during ticket creation. 
+•	Introduce SLA monitoring and resolution time reporting. 
+Outcome / Business Value
+•	Converted unstructured ticket data into a management reporting dashboard. 
+•	Provided the first consolidated view of IT support performance and workload trends. 
+•	Identified data quality gaps preventing accurate service measurement. 
+•	Established the reporting and data standards required for future SLA tracking, resolution-time analysis, and operational performance monitoring.
+
+5. Enterprise Social Media Analytics Platform
+Status
+In Progress
+Role
+Business Process & Data Analyst (Collaborating with Data Engineer)
+
+Objective
+Develop a centralized analytics platform that consolidates social media performance data from multiple channels into a single reporting environment, enabling management to monitor performance, evaluate marketing effectiveness, and make data-driven decisions.
+Business Problem
+The organization lacked a centralized reporting solution for social media performance. Marketing metrics were spread across multiple platforms, resulting in manual reporting efforts, inconsistent data sources, and limited visibility into overall audience growth, reach, engagement, and content performance. Management required a single source of truth to support timely and informed decision-making.
+Responsibilities
+•	Collaborate with the Data Engineer to define business and reporting requirements. 
+•	Identify key social media performance metrics required by management. 
+•	Support API integration requirements and data validation activities. 
+•	Define reporting KPIs and dashboard requirements. 
+•	Validate extracted data from social media platforms. 
+•	Support dashboard design and business insight development. 
+•	Translate business reporting needs into analytics requirements. 
+Platforms Integrated
+•	Facebook 
+•	Instagram 
+•	LinkedIn 
+•	TikTok 
+•	YouTube 
+Data Sources
+•	Meta Graph API (Facebook & Instagram) 
+•	LinkedIn API 
+•	TikTok API 
+•	YouTube Data API 
+Data Architecture
+Social Media Platforms
+→ API Extraction
+→ ETL Pipeline
+→ PostgreSQL Data Warehouse
+→ Power BI Dashboard
+→ Business Insights & Reporting
+Key Metrics
+Audience Growth
+•	Total Followers 
+•	New Followers 
+•	Follower Growth Rate 
+Reach & Visibility
+•	Reach 
+•	Impressions 
+•	Page Views 
+•	Profile Visits 
+Engagement
+•	Likes 
+•	Comments 
+•	Shares 
+•	Reactions 
+•	Engagement Rate 
+Content Performance
+•	Top Performing Posts 
+•	Post Reach 
+•	Post Engagement 
+•	Content Interaction Trends 
+Platform Performance
+•	Performance by Channel 
+•	Audience Growth by Platform 
+•	Engagement Comparison Across Platforms 
+Deliverables
+•	Social Media ETL Pipeline 
+•	Multi-Platform API Integrations 
+•	PostgreSQL Analytics Database 
+•	Centralized Reporting Dataset 
+•	Power BI Executive Dashboard 
+•	Social Media KPI Framework 
+•	Performance Monitoring Reports 
+Technologies
+•	Python 
+•	PostgreSQL 
+•	REST APIs 
+•	Meta Graph API 
+•	LinkedIn API 
+•	TikTok API 
+•	YouTube Data API 
+•	Power BI 
+•	Git 
+•	GitHub 
+Stakeholders
+•	Marketing Team 
+•	Digital Marketing Team 
+•	Management Team 
+•	Data Engineering Team 
+•	Business Leadership 
+Expected Outcome / Business Value
+•	Create a single source of truth for social media performance reporting. 
+•	Eliminate manual collection of metrics from multiple platforms. 
+•	Provide real-time visibility into audience growth and engagement. 
+•	Enable management to evaluate marketing effectiveness using consistent KPIs. 
+•	Support data-driven decisions on content strategy, audience targeting, and marketing investments. 
+Achievements
+•	Completed process documentation, flowcharts, data mapping tables, and improvement recommendations for 10+ business functions, including HR, Payroll, Administration, Sales (2WH & 3WH), Production (2WH & 3WH), IT, Spare Parts, and Tyre. 
+•	Established a centralized repository of process documentation and operational knowledge assets to support process standardization, knowledge transfer, and future digital transformation initiatives. 
+•	Documented and standardized business data elements through the development of data mapping tables, naming conventions, and data dictionaries to support data quality and governance initiatives. 
+•	Delivered Microsoft Loop training to Heads of Department, Deputy Sales Leads, and Regional Managers, supporting adoption of a centralized documentation and collaboration platform. 
+•	Produced the process maps, workflow requirements, and business rules used as a reference for the development of the company's HR recruitment portal. 
+•	Developed the organization's first centralized website analytics platform using Google Analytics 4, Python, PostgreSQL, and Metabase, creating a single source of truth for website performance reporting. 
+•	Designed and implemented an end-to-end ETL process that extracts, transforms, and loads website analytics data into a centralized PostgreSQL reporting database. 
+•	Built a five-page executive dashboard covering website performance, traffic acquisition, audience demographics, content engagement, product interest, and growth trends. 
+•	Generated business insights that identified key traffic channels, visitor markets, audience retention trends, and product categories attracting the highest customer interest. 
+•	Built IT service desk reporting dashboards and identified data quality issues affecting SLA measurement, turnaround-time reporting, and operational performance monitoring. 
+•	Collaborated with a Data Engineer to develop a centralized social media analytics platform integrating Facebook, Instagram, LinkedIn, TikTok, and YouTube data into PostgreSQL for enterprise reporting and dashboarding. 
+•	Defined reporting requirements and KPI frameworks for social media performance measurement, including follower growth, impressions, reach, engagement, content performance, and platform-level analytics. 
+•	Contributed to the creation of a single source of truth for social media reporting, reducing manual reporting efforts and improving management visibility into digital marketing performance. 
+•	Supported digital transformation initiatives through process improvement, data governance, analytics reporting, and business intelligence solutions across multiple business functions.
+
+2.	Human Resource Executive | HR Operations & Workforce Data Management
+DAG Industries Nigeria Ltd.
+February 2017 – October 2025
+Role Summary
+Supported HR operations, workforce administration, employee records management, payroll preparation, attendance reporting, telecom administration, and workforce data management. Maintained employee and operational records, produced workforce reports, coordinated employee onboarding activities, managed corporate telecom services, and supported payroll and administrative processes through accurate data validation, reconciliation, and reporting.
+
+Responsibilities
+Workforce Operations
+•	Managed end-to-end onboarding activities, ensuring complete employee documentation and compliance with company requirements. 
+•	Coordinated employment documentation, guarantor forms, payroll records, employee files, and academic credentials. 
+•	Maintained personnel records and employee documentation throughout the employee lifecycle. 
+•	Supported day-to-day HR operations and workforce administration activities. 
+
+Workforce Data Management
+•	Maintained and updated employee records within the HR Management Information System (MIS). 
+•	Validated employee information to ensure accuracy and completeness of workforce records. 
+•	Managed employee attendance, HMO, payroll, and workforce-related data. 
+•	Maintained structured workforce information to support reporting and operational decision-making. 
+•	Performed regular data verification and record maintenance activities. 
+
+Payroll & Attendance Administration
+•	Supported monthly payroll preparation through attendance verification and payroll data consolidation. 
+•	Processed leave records, attendance information, pension deductions, tax deductions, and other payroll-related data. 
+•	Consolidated biometric attendance reports and validated attendance submissions from line managers. 
+•	Prepared payroll input data for salary processing activities. 
+
+Reporting & Analytics
+•	Generated monthly attendance and workforce reports using Microsoft Excel. 
+•	Produced reports supporting payroll processing, workforce planning, and management decision-making. 
+•	Maintained structured reporting datasets and workforce records. 
+•	Applied Excel functions, including VLOOKUP, to validate and reconcile workforce and operational data. 
+•	Supported management with workforce-related reporting requests and data analysis.
+Telecom Operations, Reconciliation & Vendor Management
+•	Managed approximately 500 corporate Airtel lines used across the organization. 
+•	Served as the primary liaison between the company and Airtel account management teams. 
+•	Coordinated the resolution of network, connectivity, recharge, and service-related issues to minimize business disruption. 
+•	Prepared monthly telecom payment schedules and supporting documentation for payment processing. 
+•	Performed recharge allocation verification and reconciliation using Microsoft Excel. 
+•	Utilized VLOOKUP and other Excel functions to validate telecom usage records, recharge allocations, and payment data. 
+•	Maintained accurate telecom records and monitored service utilization. 
+•	Ensured continuity of telecom services through regular communication with Airtel and internal stakeholders.
+Field Operations Support
+•	Processed weekly operational allowances for Area Sales Managers and Area Service Managers through the Senri mobile application. 
+•	Validated supporting operational records before payment processing. 
+•	Ensured timely processing of field operations allowances and related documentation. 
+Key Achievements
+•	Managed and maintained workforce, attendance, payroll, HMO, and employee records, ensuring accuracy and completeness of HR data throughout the employee lifecycle. 
+•	Produced monthly workforce and attendance reports that supported payroll processing, workforce planning, and management decision-making. 
+•	Managed approximately 500 corporate Airtel lines and served as the primary liaison between the organization and Airtel account management teams. 
+•	Coordinated the resolution of telecom service, recharge, and network-related issues, helping ensure uninterrupted communication services across the organization. 
+•	Prepared telecom payment schedules and performed recharge allocation reconciliations using Microsoft Excel and VLOOKUP to improve payment accuracy and accountability. 
+•	Processed and validated weekly operational allowances for Area Sales Managers and Area Service Managers through the Senri mobile application. 
+•	Improved operational data accuracy through ongoing validation, reconciliation, and maintenance of workforce, payroll, attendance, and telecom records. 
+
+Systems & Tools Used
+HR & Operational Systems
+•	HR Management Information System (MIS) 
+•	Biometric Attendance System 
+•	Senri Mobile Application 
+Reporting & Productivity Tools
+•	Microsoft Excel 
+o	VLOOKUP 
+o	Pivot Tables 
+o	Data Validation 
+o	Reporting & Reconciliation 
+•	Microsoft Word 
+•	Microsoft Outlook 
+•	Microsoft Office Suite 
+Vendor & Service Platforms
+•	Airtel Corporate Services 
+
+Stakeholders
+Internal Stakeholders
+•	Employees 
+•	HR Department 
+•	Finance Department 
+•	Payroll Team 
+•	Department Managers 
+•	Area Sales Managers 
+•	Area Service Managers 
+•	Executive Management 
+External Stakeholders
+•	Airtel Account Management Team 
+•	Telecom Service Providers
+•	Built strong expertise in reporting, data validation, reconciliation, stakeholder coordination, vendor management, and operational administration, providing a foundation for future roles in Business Process Analysis and Data Analytics.
+Technical Skills
+Business Analysis
+• Process Mapping
+• Process Documentation
+• AS-IS Process Analysis
+• TO-BE Process Design
+• Requirements Gathering
+• Stakeholder Management
+• Business Process Improvement
+• Standard Operating Procedure (SOP) Development
+• Workflow Analysis
+• Business Requirements Documentation
+Data Analysis & Reporting
+• Microsoft Excel
+• SQL
+• PostgreSQL
+• Python
+• Power BI
+• Metabase
+• Data Cleaning
+• Data Validation
+• Data Reconciliation
+• KPI Development
+• Dashboard Development
+• Reporting & Analytics
+Data Engineering & ETL
+• ETL Development
+• API Data Integration
+• Data Extraction
+• Data Transformation
+• Data Loading
+• PostgreSQL Database Management
+• Data Pipeline Support
+Data Governance & Documentation
+• Data Dictionary Development
+• Data Mapping
+• Data Quality Assessment
+• Data Validation
+• Naming Conventions
+• Documentation Standards
+• Process Documentation Repository Management
+Project & Collaboration Tools
+• Jira
+• Microsoft Loop
+• Microsoft Teams
+• SharePoint
+• Git
+• GitHub
+Marketing & Analytics Platforms
+• Google Analytics 4 (GA4)
+• Social Media Analytics
+• Website Analytics
+• Marketing Performance Reporting
+AI-Assisted Work
+• AI-assisted Documentation
+• AI-assisted Business Analysis
+• AI-assisted Process Mapping
+• AI-assisted Data Analysis
+• AI-assisted Report Development
+• AI-assisted Research
+• AI-assisted Workflow Design
+• AI-assisted Process Improvement Recommendations
+3.	Assistant Inventory Officer (Internship)
+Global Investment & Communication | Jul 2012 – Dec 2012 | Lagos, Nigeria
+Responsibilities
+•	Performed inventory stock checks and maintained inventory records. 
+•	Verified inventory against purchase orders and supplier invoices. 
+•	Assisted in preparing purchase orders and inventory documentation. 
+•	Coordinated with suppliers and internal teams to support inventory operations. 
+Tools
+•	Microsoft Excel 
+•	Inventory Records 
+•	Purchase Orders 
+•	Inventory Documentation
+
+Key Achievements
+•	Supported inventory accuracy through regular stock verification and record maintenance. 
+•	Assisted in maintaining inventory documentation and purchase order records
+
+4.	NYSC Teaching Intern
+National Youth Service Corps | Nov 2014 – Nov 2015 | Ebonyi State
+Responsibilities
+•	Delivered lessons in Accounting, Commerce, ICT, and Home Economics. 
+•	Prepared lesson plans and instructional materials. 
+•	Planned and facilitated a three-day skills acquisition programme. 
+•	Participated in community development and educational outreach initiatives. 
+
+Tools
+•	Microsoft Office Suite 
+•	Teaching Materials 
+•	Lesson Plans 
+
+Key Achievements
+•	Delivered classroom instruction across multiple subject areas. 
+•	Successfully facilitated a three-day skills acquisition programme for community participants. 
+•	Contributed to community development initiatives during the NYSC service year.
+
+Certifications
+Data Analytics, Data Engineering & AI
+•	ALX Data Analytics — ALX Africa (2026) 
+•	Diploma in Data Engineering — AltSchool Africa (2024) 
+•	Google Data Analytics Professional Certificate — Google (2022) 
+•	Practical SQL Bootcamp for Data Analysts and Data Scientists — Udemy (2025) 
+•	AWS AI Practitioner Challenge — Udacity (2026) 
+•	Data Science — Udemy
+Business Analysis, Project Management & Planning
+•	Certified Project Manager (CPM) — International Institute of Project Management Professionals (IIPMP) (2015) 
+•	Planning & Scheduling: Be the Professional from Scratch — Udemy (2020)
+Human Resources
+•	Student Member — Chartered Institute of Personnel Management of Nigeria (CIPM) 
+•	HR Analytics Using MS Excel for Human Resource Management — Udemy (2023) 
+
+Quality Management, Audit & Compliance
+•	ISO 9001:2015 Internal Auditor — G. Pastures International Ltd. / PECB Approved Partner (2022) 
+•	ISO 9001:2015 Quality Management Systems Certified — G. Pastures International Ltd. / PECB Approved Partner (2022) 
+•	ISO 14001:2015 Environmental Management Systems Certified — G. Pastures International Ltd. (2022)
+Health, Safety & Environment
+•	Health, Safety, Security & Environment (HSSE) — Millennium Training Acquisition Limited (2015) 
+Professional Memberships
+•	Student Member — Chartered Institute of Personnel Management of Nigeria (CIPM) 
+Education
+Federal University of Technology, Owerri (FUTO)
+Bachelor of Technology (B.Tech), Project Management Technology
+2009 – 2013
+Secondary Technical School, Amangwu Ohafia
+Senior Secondary School Certificate (SSCE)
+2006 – 2008
+Training Delivered
+Microsoft Loop Adoption Training
+Role: Co-Facilitator
+Audience
+•	Cross-functional Teams 
+•	Business Users 
+•	Department Representatives 
+Topics Covered
+•	Microsoft Loop Fundamentals 
+•	Collaborative Workspaces 
+•	Knowledge Sharing 
+•	Process Documentation Management 
+•	Team Collaboration Best Practices
+•	Team Collaboration Best Practices 
+Key Contributions
+•	Supported training delivery and user adoption. 
+•	Demonstrated Microsoft Loop features and use cases. 
+•	Assisted users in adopting collaborative documentation practices.
+
+Training Materials Developed
+Oracle ERP Data Quality Awareness & User Readiness Materials
+Purpose
+Support Oracle ERP implementation and digital transformation initiatives by educating business users on data quality principles and their impact on business operations, reporting, and decision-making.
+Topics Covered
+•	Data Quality Fundamentals 
+•	Data Quality Dimensions (Accuracy, Completeness, Validity, Uniqueness, Timeliness, Consistency) 
+•	Metadata Concepts 
+•	Naming Standards & Conventions 
+•	Data Entry Best Practices 
+•	Data Governance Awareness 
+•	Oracle ERP Data Responsibilities 
+•	Business Impact of Poor Data Quality 
+•	Data Quality Controls and Standards 
+•	Key Concepts Developed
+•	Data Quality Framework 
+•	Metadata & Naming Convention Guidelines 
+•	Practical Business Examples 
+•	User Awareness Materials 
+•	ERP Data Readiness Content
+
+Oracle ERP Digital Transformation & Data Compliance Awareness Materials
+Purpose
+Create awareness and prepare business users for organizational digital transformation initiatives and Oracle ERP adoption.
+Topics Covered
+•	Digital Transformation Awareness 
+•	Oracle ERP Introduction 
+•	User Roles & Responsibilities 
+•	Data Ownership & Accountability 
+•	Data Governance Principles 
+•	Data Compliance Requirements 
+•	Standardized Business Processes 
+•	Documentation Standards 
+•	Change Readiness and Adoption 
+Key Concepts Developed
+•	ERP User Awareness Content 
+•	Change Management Materials 
+•	Data Compliance Guidance 
+•	Data Governance Awareness Materials 
+•	User Adoption Support Content
+
+SOPs & Documentation Developed
+Standard Operating Procedures (SOPs)
+Finance SOP – Purchase Order (PO) Creation & Payment Processing in Oracle Cloud ERP
+•	End-to-end PO creation process 
+•	Payment processing workflow 
+•	Payment authorization workflow 
+•	Oracle ERP transaction requirements 
+•	Screenshot-based user guide 
+•	PO matching types (2-Way, 3-Way, 4-Way) 
+•	VAT and charge account guidance
+
+Process Documentation
+Enterprise Business Process Documentation
+•	Human Resources (HR) 
+•	Administration 
+•	Payroll 
+•	Sales (2WH) 
+•	Sales (3WH) 
+•	Production (2WH) 
+•	Production (3WH) 
+•	Information Technology (IT) 
+•	Spare Parts 
+•	Tyre Business Operations 
+Key Deliverables
+•	Process Documentation 
+•	Process Flowcharts 
+•	Data Mapping Tables 
+•	Process Improvement Recommendations 
+•	Business Rules Documentation
+
+Documentation Repository
+Microsoft Loop Process Documentation Repository
+•	Centralized repository for business process documentation and supporting artifacts. 
+•	Maintained process documents, flowcharts, data mapping tables, SOPs, and process improvement recommendations.
+
+
+
+
+
