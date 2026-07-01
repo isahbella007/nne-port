@@ -64,38 +64,18 @@ export default function Hero({ data }: { data: Portfolio }) {
       </Typography>
 
       {/* Role + availability */}
-      <Box sx={{ mt: 2, display: "flex", alignItems: "center", flexWrap: "wrap", gap: 2 }}>
+      <Box sx={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: 2 }}>
         <Box
           component="p"
           sx={{ fontFamily: monoFont, fontWeight: 500, fontSize: { xs: "1rem", md: "1.15rem" }, letterSpacing: "0.04em", color: colors.inkBody }}
         >
           {data.role}
         </Box>
-        {data.available && (
-          <Box
-            sx={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: 0.75,
-              px: 1.5,
-              py: 0.5,
-              borderRadius: 999,
-              bgcolor: colors.lavenderMist,
-              border: `1px solid ${colors.borderLine}`,
-              fontFamily: monoFont,
-              fontSize: "0.78rem",
-              fontWeight: 500,
-              color: colors.orchidDeep,
-            }}
-          >
-            <Box component="span" className="status-dot" sx={{ width: 8, height: 8, borderRadius: "50%", bgcolor: "#22C55E" }} />
-            Open to work
-          </Box>
-        )}
+        
       </Box>
 
       {/* Short summary */}
-      <Box sx={{ mt: 3.5, display: "flex", gap: 2.5, maxWidth: "60ch" }}>
+      <Box sx={{ display: "flex", gap: 2.5, maxWidth: "60ch" }}>
         <Box sx={{ width: 4, borderRadius: 2, background: accentGradient, flexShrink: 0 }} />
         <Typography sx={{ fontFamily: monoFont, fontStyle: "italic", fontSize: { xs: "0.98rem", md: "1.08rem" }, lineHeight: 1.7, color: colors.inkBody }}>
           <HighlightedSummary text={data.summary} highlights={data.summaryHighlights} />

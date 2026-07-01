@@ -356,7 +356,7 @@ export const portfolio: Portfolio = {
   },
   links: {
     cv: "/NneOma%20Gibson.pdf", // file lives at public/NneOma Gibson.pdf
-    linkedin: "#", // TODO: full https://linkedin.com/in/... URL
+    linkedin: "https://www.linkedin.com/in/nnenna-gibson-365600108", // TODO: full https://linkedin.com/in/... URL
     email: "nnennak641@outlook.com",
     phone: "+2348169328534",
   },
